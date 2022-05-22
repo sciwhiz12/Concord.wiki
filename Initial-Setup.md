@@ -1,9 +1,9 @@
-The following are complete steps to install Concord on your server.
+The following are the complete steps to install Concord on your server.
 
 1. Download and install the mod to your server.
    This step is the same as installing a regular mod.
 
-1. Create a Discord bot and configure it with the correct permissions:
+1. Create a Discord bot and configure it with the correct permissions.
    1. Go to the [Discord Developer Portal, then Applications](https://discord.com/developers/applications).
    1. Click `New Application` at the top-right, near your avatar.
    1. Type a name for your new discord bot, then click `Create`.
