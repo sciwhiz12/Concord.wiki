@@ -6,13 +6,13 @@ The following are the complete steps to install Concord on your server.
 1. Create a Discord bot and configure it with the correct permissions.
    1. Go to the [Discord Developer Portal, then Applications](https://discord.com/developers/applications).
    1. Click `New Application` at the top-right, near your avatar.
-   1. Type a name for your new discord bot, then click `Create`.
+   1. Type a name for your new discord bot, tick the checkbox signifying your agreement to the [Developer Terms of Service](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) and [Developer Policy](https://discord.com/developers/docs/policies-and-agreements/developer-policy), and then click `Create`.
    1. Go to the `Bot` menu on the left, then click `Add Bot`, then click `Yes, do it!`.
    1. Copy the bot user's token by clicking `Copy`, and save this temporarily for the next step.
       - If you need to view the token again, click `Reset Token` to reset the token and view the newly generated token.
-   1. Scroll down and activate the `Presence Intent`, `Server Members Intent`, and `Message Intent` switches, then click `Save Changes`.
+   1. Scroll down and activate the `Presence Intent`, `Server Members Intent`, and `Message Content Intent` switches, then click `Save Changes`.
    1. Go to the `OAuth2` menu on the left and click on the `URL Generator` sub-menu.
-   1. Select the `bot` scope, then scroll down and select the following permissions: 
+   1. Select the `bot` scope, then scroll down and select the following bot permissions: 
       - Under the `General Permissions` column: `Read Messages/View Channels`
       - Under the `Text Permissions` column: `Send Messages`.
    1. Copy the link using the `Copy` button, then paste into your browser's address bar.
